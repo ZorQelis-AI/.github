@@ -1,8 +1,8 @@
 # ZorQelis AI
 
-We research, train and ship AI: open-weight reasoning models, a decision model, and the SoreQen products built on them. ZorQelis AI Private Limited, India.
+ZorQelis AI is an AI research company in India. It builds open-weight reasoning models, and SoreQen, one app for chat, code, design and work with your files.
 
-[Website](https://zorqelisai.com) · [Research](https://zorqelisai.com/research) · [Models](https://zorqelisai.com/models) · [Hugging Face](https://huggingface.co/zorqelis-ai) · [X](https://x.com/ZorQelisAI) · [LinkedIn](https://www.linkedin.com/company/zorqelis-ai)
+[Website](https://zorqelisai.com) · [Research](https://zorqelisai.com/research) · [Models](https://zorqelisai.com/models) · [Hugging Face](https://huggingface.co/zorqelis-ai) · [LinkedIn](https://www.linkedin.com/company/zorqelis-ai) · [X](https://x.com/ZorQelisAI) · [YouTube](https://www.youtube.com/@ZorQelisAI)
 
 ## Products
 
@@ -26,6 +26,10 @@ The desktop app is on [soreqen.com/download](https://soreqen.com/download) for W
 
 Weights and datasets are on [Hugging Face](https://huggingface.co/zorqelis-ai).
 
+## Research
+
+[**Tessera**](https://zorqelisai.com/research) is a model architecture of our own design. In our test at 1.25 billion parameters, it held 128,000 tokens of context in 53 times less memory than a standard transformer. SoreQen S2, our next family of models, is being developed on it. None of those models is trained yet.
+
 ## Security and contact
 
-Report a vulnerability to **security@zorqelisai.com** (see our [security policy](https://github.com/ZorQelis-AI/.github/blob/main/SECURITY.md)). For everything else: **hello@zorqelisai.com**.
+Report a vulnerability to **security@zorqelisai.com** (see our [security policy](https://github.com/ZorQelis-AI/.github/blob/main/SECURITY.md)). For everything else: **official@zorqelisai.com**.
